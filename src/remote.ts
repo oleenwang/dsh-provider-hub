@@ -21,7 +21,7 @@
  * it. A missing kit therefore yields an empty snapshot and one informational
  * log line, never an exception.
  *
- * @module dsh-provider-hub/remote
+ * @module @oleenwang/dsh-provider-hub/remote
  */
 
 import type { Context } from '@deepseek-ai/cordis'
@@ -126,7 +126,7 @@ export class ProviderHubRemoteService extends TypertRemoteService {
     if (kit === undefined && !this.reportedMissingKit) {
       this.reportedMissingKit = true
       this.ctx.logger.info(
-        'dsh-provider-hub: the shared provider kit is not installed; the provider hub shows no provider',
+        '@oleenwang/dsh-provider-hub: the shared provider kit is not installed; the provider hub shows no provider',
       )
     }
     return kit
@@ -146,6 +146,6 @@ export function applyProviderHubRemote(ctx: Context): void {
     const unregister = registry.register(PROVIDER_HUB_HOST_CONTRIBUTION)
     // The registry's own effect would outlive this fiber; withdraw the
     // contribution when the plugin unloads.
-    remoteCtx.effect(() => () => void unregister(), 'dsh-provider-hub: provider hub remote')
+    remoteCtx.effect(() => () => void unregister(), '@oleenwang/dsh-provider-hub: provider hub remote')
   })
 }

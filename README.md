@@ -1,4 +1,4 @@
-# dsh-provider-hub
+# @oleenwang/dsh-provider-hub
 
 DSH LLM provider 生态的 **L2 统一 UI 壳**：一个设置页里同时展示所有已注册到共享契约的服务商。
 
@@ -6,9 +6,9 @@ DSH LLM provider 生态的 **L2 统一 UI 壳**：一个设置页里同时展示
 
 ## 它是什么
 
-- **Host 半边**（`dsh-provider-hub`）：把 `dsh-provider-kit` 的进程级注册表通过一个 Typert Remote 暴露出去，
+- **Host 半边**（`@oleenwang/dsh-provider-hub`）：把 `dsh-provider-kit` 的进程级注册表通过一个 Typert Remote 暴露出去，
   暴露两个方法：`providerHub.snapshot()`（全部服务商的完整快照）与 `providerHub/usage(range)`（指定区间的用量序列）。
-- **Web 半边**（`dsh-provider-hub/client`）：在浏览器里挂载 Remote，注册 `settings.section` 插槽，
+- **Web 半边**（`@oleenwang/dsh-provider-hub/client`）：在浏览器里挂载 Remote，注册 `settings.section` 插槽，
   用 kit 自带的 React 组件把每个服务商渲染成一张卡片。
 
 ## 红线
@@ -26,7 +26,7 @@ hub **不认识任何上游**：没有 endpoint、没有 header、没有价格�
 ## 三层架构
 
 ```
-L2  dsh-provider-hub        统一 UI 壳，渲染每一个已注册的服务商   ← 本仓库
+L2  @oleenwang/dsh-provider-hub        统一 UI 壳，渲染每一个已注册的服务商   ← 本仓库
 L1  dsh-commandcode-provider / dsh-opencode-go   协议、传输、计价
 L0  dsh-provider-kit        契约、注册表、共享逻辑
 ```
@@ -37,7 +37,7 @@ L0  dsh-provider-kit        契约、注册表、共享逻辑
 ## 安装
 
 ```bash
-npm install dsh-provider-hub
+npm install @oleenwang/dsh-provider-hub
 ```
 
 `dsh-provider-kit` 是 **可选 peer dependency**：宿主没装 kit 时，hub 会显示 "宿主未安装共享 provider 套件" 的空态，

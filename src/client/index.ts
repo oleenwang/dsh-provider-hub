@@ -16,7 +16,7 @@
  * 4. The hub imports NO provider package: it reads the shared registry, and
  *    the shared registry is the only thing it knows about.
  *
- * @module dsh-provider-hub/client
+ * @module @oleenwang/dsh-provider-hub/client
  */
 
 import type { Context } from '@deepseek-ai/cordis'
@@ -65,10 +65,10 @@ export function apply(ctx: Context): void {
   const remote = (ctx as unknown as { remote: HubRemote }).remote
   ctx.effect(
     () => ctx.locale.register(PROVIDER_HUB_LOCALE_NS, { zh, en }),
-    'dsh-provider-hub: copy dictionaries',
+    '@oleenwang/dsh-provider-hub: copy dictionaries',
   )
   const mounted = remote.$mount(PROVIDER_HUB_CLIENT_CONTRIBUTION)
-  ctx.effect(async () => await mounted, 'dsh-provider-hub: remote contribution')
+  ctx.effect(async () => await mounted, '@oleenwang/dsh-provider-hub: remote contribution')
   ctx.effect(() => {
     const store = createHubStore({
       read: async range => {
@@ -95,5 +95,5 @@ export function apply(ctx: Context): void {
       dispose()
       store.dispose()
     }
-  }, 'dsh-provider-hub: settings section')
+  }, '@oleenwang/dsh-provider-hub: settings section')
 }

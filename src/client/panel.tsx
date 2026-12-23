@@ -15,7 +15,7 @@
  * 3. The page's own copy is localized through the injected `t`; the kit's
  *    components ship English copy, which is documented in the README.
  *
- * @module dsh-provider-hub/client/panel
+ * @module @oleenwang/dsh-provider-hub/client/panel
  */
 
 import * as React from 'react'

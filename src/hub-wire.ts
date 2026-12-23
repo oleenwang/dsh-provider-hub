@@ -14,13 +14,13 @@
  * points, catalog entries), so the wire carries the contract verbatim and no
  * provider-specific codec has to be taught to the carrier.
  *
- * @module dsh-provider-hub/wire
+ * @module @oleenwang/dsh-provider-hub/wire
  */
 
 import type { InvocationDescriptor, TypertRemoteContribution } from '@deepseek-ai/dsh-typert-protocol'
 
 /** The npm package that owns the hub's Remote methods. */
-export const PROVIDER_HUB_PACKAGE = 'dsh-provider-hub'
+export const PROVIDER_HUB_PACKAGE = '@oleenwang/dsh-provider-hub'
 
 /**
  * The contract revision reported when no snapshot could be taken.
@@ -47,7 +47,7 @@ export const PROVIDER_HUB_NAMESPACE = 'providerHub'
  * broken provider.
  */
 export const PROVIDER_HUB_SNAPSHOT_DESCRIPTOR: InvocationDescriptor = {
-  id: 'dsh-provider-hub#snapshot',
+  id: '@oleenwang/dsh-provider-hub#snapshot',
   service: PROVIDER_HUB_SERVICE,
   namespace: PROVIDER_HUB_NAMESPACE,
   method: 'snapshot',
@@ -59,7 +59,7 @@ export const PROVIDER_HUB_SNAPSHOT_DESCRIPTOR: InvocationDescriptor = {
 
 /** The usage series of every provider for one date range. */
 export const PROVIDER_HUB_USAGE_DESCRIPTOR: InvocationDescriptor = {
-  id: 'dsh-provider-hub#usage',
+  id: '@oleenwang/dsh-provider-hub#usage',
   service: PROVIDER_HUB_SERVICE,
   namespace: PROVIDER_HUB_NAMESPACE,
   method: 'usage',

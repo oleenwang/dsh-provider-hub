@@ -19,7 +19,7 @@ jobs:
     timeout-minutes: 15
     defaults:
       run:
-        working-directory: dsh-provider-hub
+        working-directory: @oleenwang/dsh-provider-hub
     steps:
       # The shared kit is a SIBLING checkout, because the hub depends on it
       # through `file:../dsh-provider-kit`. Both repositories are checked out
@@ -36,14 +36,14 @@ jobs:
           ref: main
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
-          path: dsh-provider-hub
+          path: @oleenwang/dsh-provider-hub
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 24.22.3
           cache: npm
           cache-dependency-path: |
             dsh-provider-kit/package-lock.json
-            dsh-provider-hub/package-lock.json
+            @oleenwang/dsh-provider-hub/package-lock.json
       # The kit must be BUILT before the hub compiles: the hub imports
       # `dsh-provider-kit` and `dsh-provider-kit/client`, and both entry
       # points resolve to `lib/`, which is not part of the git tree.

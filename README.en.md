@@ -1,4 +1,4 @@
-# dsh-provider-hub
+# @oleenwang/dsh-provider-hub
 
 The **L2 shared UI shell** of the DSH LLM provider ecosystem: one settings page that shows every
 provider registered against the shared provider contract.
@@ -7,10 +7,10 @@ provider registered against the shared provider contract.
 
 ## What it is
 
-- **Host half** (`dsh-provider-hub`): publishes the process-wide registry of `dsh-provider-kit` through a
+- **Host half** (`@oleenwang/dsh-provider-hub`): publishes the process-wide registry of `dsh-provider-kit` through a
   Typert Remote with exactly two methods — `providerHub.snapshot()` (the full snapshot of every provider)
   and `providerHub/usage(range)` (the usage series for one inclusive date range).
-- **Web half** (`dsh-provider-hub/client`): mounts the Remote in the browser, registers a
+- **Web half** (`@oleenwang/dsh-provider-hub/client`): mounts the Remote in the browser, registers a
   `settings.section` slot and renders one card per provider with the kit's own React components.
 
 ## The red line
@@ -29,7 +29,7 @@ Therefore:
 ## Three layers
 
 ```
-L2  dsh-provider-hub        shared UI shell, renders every registered provider   ← this repository
+L2  @oleenwang/dsh-provider-hub        shared UI shell, renders every registered provider   ← this repository
 L1  dsh-commandcode-provider / dsh-opencode-go   protocol, transport, pricing
 L0  dsh-provider-kit        contract, registry, shared logic
 ```
@@ -40,7 +40,7 @@ never imports the hub, the hub never imports a provider; they meet only through 
 ## Install
 
 ```bash
-npm install dsh-provider-hub
+npm install @oleenwang/dsh-provider-hub
 ```
 
 `dsh-provider-kit` is an **optional peer dependency**: without the kit in the Host the hub renders a

@@ -1,6 +1,6 @@
 {
-  "name": "dsh-provider-hub",
-  "version": "0.1.0",
+  "name": "@oleenwang/dsh-provider-hub",
+  "version": "0.6.0",
   "description": "Shared provider hub UI shell for DeepSeek Harness LLM provider plugins: one section per provider registered in dsh-provider-kit, a degraded card per failed provider. Protocol-neutral: the hub knows no upstream.",
   "license": "MIT",
   "type": "module",
@@ -39,11 +39,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/oleenwang/dsh-provider-hub.git"
+    "url": "git+https://github.com/oleenwang/@oleenwang/dsh-provider-hub.git"
   },
-  "homepage": "https://github.com/oleenwang/dsh-provider-hub#readme",
+  "homepage": "https://github.com/oleenwang/@oleenwang/dsh-provider-hub#readme",
   "bugs": {
-    "url": "https://github.com/oleenwang/dsh-provider-hub/issues"
+    "url": "https://github.com/oleenwang/@oleenwang/dsh-provider-hub/issues"
   },
   "keywords": [
     "deepseek-harness",

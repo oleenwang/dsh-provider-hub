@@ -7,7 +7,7 @@
  * chrome the hub owns: the page title, the refresh action, the range picker
  * and the empty and degraded states.
  *
- * @module dsh-provider-hub/client/i18n
+ * @module @oleenwang/dsh-provider-hub/client/i18n
  */
 
 /** The locale namespace of the hub's settings page. */

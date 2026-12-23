@@ -8,7 +8,7 @@
  * The subscription uses `useSyncExternalStore`, so the page re-renders
  * exactly when the store publishes — never on its own.
  *
- * @module dsh-provider-hub/client/section
+ * @module @oleenwang/dsh-provider-hub/client/section
  */
 
 import * as React from 'react'

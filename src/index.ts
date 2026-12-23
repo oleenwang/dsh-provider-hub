@@ -1,5 +1,5 @@
 /**
- * `dsh-provider-hub` — the shared UI shell of the DSH provider ecosystem.
+ * `@oleenwang/dsh-provider-hub` — the shared UI shell of the DSH provider ecosystem.
  *
  * The hub is the L2 layer: it reads the protocol-neutral registry of
  * `dsh-provider-kit` and shows every provider that registered itself in one
@@ -10,7 +10,7 @@
  * The Host half publishes the registry through a Typert Remote; the Web half
  * (`./client/index.ts`) renders it with the kit's own components.
  *
- * @module dsh-provider-hub
+ * @module @oleenwang/dsh-provider-hub
  */
 
 import type { Context } from '@deepseek-ai/cordis'

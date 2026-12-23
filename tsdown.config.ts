@@ -55,7 +55,7 @@ export default defineConfig([
     dtsOptions: { resolve: false },
     outExtensions: () => ({ js: '.js', dts: '.d.ts' }),
     banner: {
-      js: 'window.__ModuleLoader__.load({ id: "dsh-provider-hub", factory: (require) => { var module = { exports: {} }; var exports = module.exports;',
+      js: 'window.__ModuleLoader__.load({ id: "@oleenwang/dsh-provider-hub", factory: (require) => { var module = { exports: {} }; var exports = module.exports;',
     },
     footer: {
       js: 'return module.exports; } });',

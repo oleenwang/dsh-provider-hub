@@ -11,7 +11,7 @@
  * The payload types are the shared contract's own types (`dsh-provider-kit`),
  * never a copy of them: the hub carries facts, it does not interpret them.
  *
- * @module dsh-provider-hub/shared/remote-namespace
+ * @module @oleenwang/dsh-provider-hub/shared/remote-namespace
  */
 
 import type { RemoteResult } from '@deepseek-ai/dsh-typert-protocol'

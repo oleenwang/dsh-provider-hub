@@ -17,7 +17,7 @@
  * 3. `dispose()` stops the store: a late read that resolves afterwards is
  *    dropped instead of resurrecting a disposed page.
  *
- * @module dsh-provider-hub/client/store
+ * @module @oleenwang/dsh-provider-hub/client/store
  */
 
 import type { ProviderSnapshot, UsageRange, UsageSeries } from 'dsh-provider-kit'
